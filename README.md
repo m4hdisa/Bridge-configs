@@ -16,9 +16,9 @@ To use Cloudflare WARP, Bridge first needs a WARP account from Cloudflare's sign
 
 ## How the list is made
 
-Once a day a GitHub Action gathers links from public GitHub lists and the public preview pages of the channels. It drops anything that isn't encrypted, doesn't check the server's certificate, or points at a local or `.ir` address. It then tests the rest with the real sing-box and Xray cores, and keeps those that carry HTTPS with a valid certificate and leave outside Iran. Names from the sources, which are mostly adverts, are replaced.
+Every 3 hours a GitHub Action gathers links from public GitHub lists and the public preview pages of the channels. It drops anything that isn't encrypted, doesn't check the server's certificate, or points at a local or `.ir` address. It then tests the rest with the real sing-box and Xray cores, and keeps those that carry HTTPS with a valid certificate and leave outside Iran. Names from the sources, which are mostly adverts, are replaced.
 
-For `cloudflare.txt`, every VLESS or Trojan config on WebSocket, HTTPUpgrade, XHTTP or gRPC with a Host is moved onto a Cloudflare address, with its Host as the server name, since Cloudflare picks the origin by name. This idea, and many of the sources, come from [patterniha/Free-Configs](https://github.com/patterniha/Free-Configs) (MIT); only what the official cores understand is used.
+For `cloudflare.txt`, every VLESS or Trojan config on WebSocket, HTTPUpgrade, XHTTP or gRPC with a Host is moved onto a Cloudflare address, with its Host as the server name, since Cloudflare picks the origin by name. This idea, and many of the sources, come from [patterniha/Free-Configs](https://github.com/patterniha/Free-Configs) (MIT); only what the official cores understand is used. Some sources, the Telegram channels and the idea of putting XHTTP first (it gets through best from Iran) come from [Mehinator/Derafsh](https://github.com/Mehinator/Derafsh) (MIT, Copyright (c) Mehinator), whose tested list is one of the sources.
 
 The tests run outside Iran, so they weed out dead servers, not filtered ones. Bridge tests the list again on your own network.
 

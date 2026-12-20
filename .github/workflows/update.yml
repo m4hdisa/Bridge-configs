@@ -2,7 +2,8 @@ name: Update the clean list
 
 on:
   schedule:
-    - cron: '17 3 * * *'
+    # Every 3 hours: free configs die within hours.
+    - cron: '17 */3 * * *'
   workflow_dispatch:
 
 permissions:
